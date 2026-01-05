@@ -1,32 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto|Material+Icons">
-<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.7.7/angular.min.js"></script>
-<link href="vp.png" rel="icon">
-<style>
-body {
-	font-family: Arial;
-	margin: 0;
-	min-width: 600px;
-	min-height: 400px;
-}
-#printgrid {
-	height: 100vh;
-}
-#vpcalbar.printcalbar {
-	background-color: unset;
-}
-.printcalbar {
-	pointer-events: none;
-}
-.printcalbar .checked {
-	display: none;
-}
-</style>
-<title>Print</title>
+	<link rel="stylesheet" type="text/css" href="vpprint.css">
 </head>
 <body ng-app="vpPrintApp" ng-cloak>
 <vp-print-grid id="printgrid"/>
